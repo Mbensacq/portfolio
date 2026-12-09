@@ -54,7 +54,7 @@ export const facts: readonly Fact[] = [
   },
   {
     id: 'agents',
-    value: '170+',
+    value: '450+',
     text: 'pull requests fusionnées par l’équipe d’agents IA que j’ai conçue pour aqfish.',
   },
   {
@@ -98,7 +98,7 @@ export const projects: readonly Project[] = [
     kicker: 'Orchestration d’agents IA',
     tagline: 'Simulateur d’aquarium 3D développé par une équipe d’agents IA',
     description:
-      'J’ai conçu le socle du projet et la chaîne d’agents (planification, développement, tests, revue, supervision)\u00a0; les agents écrivent l’application et la livrent en continu. Plus de 170\u00a0pull requests fusionnées à ce jour.',
+      'J’ai conçu le socle du projet et la chaîne d’agents (planification, développement, tests, revue, supervision)\u00a0; les agents écrivent l’application et la livrent en continu. Plus de 450\u00a0pull requests fusionnées à ce jour.',
     highlights: [
       'Chaque cycle enchaîne planification, développement, tests de bout en bout et revue\u00a0; le suivant démarre dès que le précédent se termine.',
       'Un agent superviseur publie un rapport quotidien, un autre relance la chaîne si elle s’arrête.',
